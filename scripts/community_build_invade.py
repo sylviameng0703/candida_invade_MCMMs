@@ -12,11 +12,11 @@ micom.logger.setLevel(logging.ERROR)
 
 # Paths and parameters
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-TAXONOMY_FILE = PROJECT_ROOT / 'model_inputs/taxonomy_invaded0.1_species_5e-5.csv'
-MEDIA_FILE = PROJECT_ROOT / 'model_inputs/GVM_species_anaerobic_final_medium.csv'
-OUT_DIR = PROJECT_ROOT / 'model_runs/main_models'
-PATH_AGORA = Path('/path/to/AGORA201')
-PATH_FUNGI = Path('/path/to/mapped_models')
+TAXONOMY_FILE = PROJECT_ROOT / 'data/taxonomy_invaded0.1_species_5e-5.csv'
+MEDIA_FILE = PROJECT_ROOT / 'data/GVM_species_anaerobic_final_medium.csv'
+OUT_DIR = PROJECT_ROOT / 'data_outputs/main_models'
+PATH_AGORA = PROJECT_ROOT / 'data/AGORA201'
+PATH_FUNGI = PROJECT_ROOT / 'data/mapped_models'
 PREFIX = '0.1cal'
 MIN_ABUNDANCE = 5e-5
 max_procs = 10

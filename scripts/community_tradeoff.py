@@ -14,8 +14,8 @@ LOGGER = micom.logger
 
 # Paths and parameters
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-MODEL_DIR = PROJECT_ROOT / 'model_runs/main_models'
-RESULTS_DIR = PROJECT_ROOT / 'model_runs/main_results'
+MODEL_DIR = PROJECT_ROOT / 'data_outputs/main_models'
+RESULTS_DIR = PROJECT_ROOT / 'data_outputs/main_results'
 CONDITION_LABEL = 'invade0.1_GVM_anaerobic'
 tradeoffs = [0.8]
 max_procs = 16
