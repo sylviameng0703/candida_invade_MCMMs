@@ -1,5 +1,7 @@
 # candida_invade_MCMMs
-This repository contains code and data to reproduce analyses for the manuscript "Integrative metagenomics and metabolic models reveal mechanistic associations between vaginal dysbiosis and Candida albicans engraftment risk".
-- Data tables containing processed species-level composition predicted growth rates and fluxes can be found in the data folder, tables exceeding 25 MB can be founder in: https://zenodo.org/records/21482757.
-- Scripts used to generate predicted growth rates and fluxes can be found in the scripts folder.
-- Jupyter notebooks used for data analysis and the production of figures in the manuscript can be found in the scripts/notebooks folder.
+
+Code and data accompanying the manuscript “Personalized vaginal metabolic niches shape Candida albicans growth potential in vulvovaginal candidiasis”.
+
+- `data/`: Species-level read counts and abundance profiles, model input tables, and predicted growth and exchange-flux results.
+- `scripts/`: Python scripts for community model construction and metabolic simulations.
+- `scripts/notebooks/`: Jupyter notebooks for input preparation, statistical analysis, and figure generation.
